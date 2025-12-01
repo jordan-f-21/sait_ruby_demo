@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>HotelApp</title>
+  <label for="fname">HotelApp</label><br><br>
+  </head>
+  <body>
+    <center>
+      <label for="fname">Enter Hotel Info</label><br>
+      <br>
+        <form method="POST" action="/index">
+          Enter number of rooms to create hotel:  <input type="text" name="num_rooms" value="-1"><br>
+          Enter party name to create party:  <input type="text" name="party_id" value="-1"><br>
+          Enter guest name and party name to add guest to party:  <input type="text" name="guest_id" value="-1"><input type="text" name="gparty_id" value="-1"><br>
+          Enter a party wanting to assign to room:  <input type="text" name="assign_p" value="-1"><br>
+          Enter number of rooms to be added:  <input type="number" name="add_rooms" value="-1"><br>
+          Enter room number to remove room:  <input type="number" name="remove_room" value="-1"><br>
+        <button type="submit">Submit</button>
+        </form>
+    </center>
+  </body>
+</html>
